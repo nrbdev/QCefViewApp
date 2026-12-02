@@ -2,7 +2,7 @@ export {}
 
 declare global {
     interface Window {
-        CallBridge: {
+        api: {
             invoke: (name: string, ...args: any[]) => void
             addEventListener: (name: string, listener: (...args: any[]) => void) => void
             removeEventListener: (name: string, listener: (...args: any[]) => void) => void

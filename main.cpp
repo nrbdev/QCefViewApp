@@ -13,7 +13,7 @@ int main(int argc, char *argv[])
 
     QCefConfig config;
     config.setUserAgent("QCefViewApp");
-    config.setBridgeObjectName("CallBridge");
+    config.setBridgeObjectName("api");
     config.setCachePath(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
 
     QCefContext cefContext(&a, argc, argv, &config);

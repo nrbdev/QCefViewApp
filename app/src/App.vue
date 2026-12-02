@@ -2,12 +2,12 @@
 
 function showNativeSideButtons() {
   console.log("Show")
-  window.CallBridge.invoke("ShowNativeButtons")
+  window.api.invoke("ShowNativeButtons")
 }
 
 function hideNativeSideButtons() {
   console.log("Hide")
-  window.CallBridge.invoke("HideNativeButtons")
+  window.api.invoke("HideNativeButtons")
 }
 </script>
 
