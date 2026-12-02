@@ -94,6 +94,21 @@ void MainWindow::onInvokeMethod(const QCefBrowserId &browserId,
         }
 
         QMessageBox::information(this->window(), title, text);
+        return;
+    }
+
+    if (method == "ShowNativeButtons") {
+        if (!ui->nativeButtonsContainer->isVisible()) {
+            ui->nativeButtonsContainer->setVisible(true);
+        }
+        return;
+    }
+
+    if (method == "HideNativeButtons") {
+        if (ui->nativeButtonsContainer->isVisible()) {
+            ui->nativeButtonsContainer->setVisible(false);
+        }
+        return;
     }
 }
 
